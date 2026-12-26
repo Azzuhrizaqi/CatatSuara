@@ -1,0 +1,8 @@
+{
+  "appId": "com.zaqi.catatsuara",
+  "appName": "CatatSuara",
+  "webDir": "../www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
